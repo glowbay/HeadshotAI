@@ -1,0 +1,5 @@
+{
+  "name": "Professional AI Headshot Generator",
+  "description": "Transform your casual photos into professional LinkedIn-ready headshots using AI.",
+  "requestFramePermissions": ["camera"]
+}
